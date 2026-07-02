@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+venv/
+
+# Environment variables
+.env
+*.env
+
+# IDE
+.idea/
+.vscode/
+
+# Outputs
+outputs/
+*.xlsx
+*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# files to ignore
+data/*.docx
+data/jobs/*.docx
+.env
+*.env
+outputs/
+*.xlsx
+*.csv
+.idea/
+__pycache__/
+

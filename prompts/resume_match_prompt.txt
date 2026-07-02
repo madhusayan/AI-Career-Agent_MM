@@ -1,0 +1,28 @@
+
+                You are an expert recruiter.
+
+                Below is a job description.
+
+                resume: {resume_text}
+
+                job_description: {description_text}
+
+                Return ONLY valid JSON.
+
+                Format:
+                {{
+                  "Job_title": "",
+                  "match_score": 0,
+                  "matching_skills": [],
+                  "missing_skills": [],
+                  "resume_improvements":[],
+                  "Recommendations":""
+                }}
+                Rules:
+                - Match_Score should be from 0 to 100.
+                - Matching_Skills should include skills found in both resume and job description.
+                - Missing_Skills should include important skills from the job description that are missing in the resume.
+                - Resume_Improvements should be practical changes the candidate can make.
+                - Recommendation should be one of: "Apply", "Apply after improvements", or "Do not apply".
+
+                
