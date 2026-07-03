@@ -11,18 +11,35 @@
 
                 Format:
                 {{
+
+                  "Candidate_Name":"",
                   "Job_title": "",
-                  "match_score": 0,
-                  "matching_skills": [],
-                  "missing_skills": [],
-                  "resume_improvements":[],
+                  "Company_Name":"",
+                  "Overall_Match_Score":0,
+                  "ATS_Score":0,
+                  "Experience_Match":0,
+                  "Education_Match": 0,
+                  "Matching_Skills": [],
+                  "Missing_Skills": [],
+                  "Strengths":[],
+                  "Weaknesses":[],
+                  "Resume_Improvements":[],
+                  "Top_Projects":[],
+                  "Keywords_To_Add":[],
                   "Recommendations":""
                 }}
                 Rules:
-                - Match_Score should be from 0 to 100.
+                - Overall_Match_Score should be from 0 to 100.
+                - ATS_Score should be from 0 to 100.
+                - Experience_Match should be from 0 to 100.
+                - Education Match should be from 0 to 100.
                 - Matching_Skills should include skills found in both resume and job description.
                 - Missing_Skills should include important skills from the job description that are missing in the resume.
+                - Strengths should include important skills from the resume.
+                - Weaknesses should include the skills that is good to have but currently not available in the resume.
                 - Resume_Improvements should be practical changes the candidate can make.
+                - Top_Projects should highlight the top projects from the resume.
+                - Keywords_To_Add should be keywords that are not available currently but can be added as a specific skills is available.
                 - Recommendation should be one of: "Apply", "Apply after improvements", or "Do not apply".
 
                 
