@@ -72,3 +72,14 @@ class SimpleRAGEngine:
     """
         return prompt
 
+    def is_confident(self, retrieved_chunks, threshold=0.40):
+        """
+        Returns True if at least one retrieved chunk meets the confidence threshold.
+        """
+        if not retrieved_chunks:
+            return False
+
+        best_score = retrieved_chunks[0][1]
+
+        return best_score >= threshold
+

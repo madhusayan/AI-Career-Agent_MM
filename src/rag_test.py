@@ -57,11 +57,20 @@ for question in questions:
         print(chunk[:300])
         print("-" * 80)
 
-    prompt = rag.build_rag_prompt(question, retrieved_chunks)
+    if rag.is_confident(retrieved_chunks):
 
-    response = call_llm(prompt)
+        prompt = rag.build_rag_prompt(question, retrieved_chunks)
 
-    answer = response["message"]["content"]
+        response = call_llm(prompt)
+
+        answer = response["message"]["content"]
+
+    else:
+
+        answer = "I could not find strong evidence in the resume to answer this question."
 
     print("\nFINAL ANSWER:")
     print(answer)
+    best_score = retrieved_chunks[0][1]
+
+    print(f"Confidence Score: {best_score:.2f}")
