@@ -1,7 +1,7 @@
 from services.document_loader import read_docx
 from services.prompt_loader import load_prompt_file
 from services.llm_service import call_llm
-from services.utils import PROMPTS_PATH, OUTPUTS_PATH
+from utils import PROMPTS_PATH, OUTPUTS_PATH
 
 
 def build_cover_letter_prompt(resume_text, description_text):
