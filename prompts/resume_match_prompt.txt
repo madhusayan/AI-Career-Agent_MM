@@ -13,7 +13,7 @@
                 {{
 
                   "Candidate_Name":"",
-                  "Job_title": "",
+                  "Job_Title": "",
                   "Company_Name":"",
                   "Overall_Match_Score":0,
                   "ATS_Score":0,
@@ -26,20 +26,30 @@
                   "Resume_Improvements":[],
                   "Top_Projects":[],
                   "Keywords_To_Add":[],
-                  "Recommendations":""
+		  "Summary": "",
+		  "Interview_Preparation": [],
+                  "Recommendation":""
                 }}
                 Rules:
+		- Candidate_Name If the candidate name is not mentioned then return "Unknown".
+		- Company_Name if the company name is not mentioned then return "Unknown",
                 - Overall_Match_Score should be from 0 to 100.
-                - ATS_Score should be from 0 to 100.
-                - Experience_Match should be from 0 to 100.
-                - Education Match should be from 0 to 100.
+                - ATS_Score should consider Keywords, Skills, Job Titles, Formatting suitability, Relevant experience
+                - Experience_Match should evaluate years of experience, industry relevance, and responsibilities.
+                - Education_Match should compare the candidate's education against the minimum education required in the job description.
                 - Matching_Skills should include skills found in both resume and job description.
-                - Missing_Skills should include important skills from the job description that are missing in the resume.
+                - Missing_Skills should include technical skills, business skills, tools, certifications, and domain knowledge from the job description that 		  are missing in the resume.
                 - Strengths should include important skills from the resume.
                 - Weaknesses should include the skills that is good to have but currently not available in the resume.
                 - Resume_Improvements should be practical changes the candidate can make.
                 - Top_Projects should highlight the top projects from the resume.
-                - Keywords_To_Add should be keywords that are not available currently but can be added as a specific skills is available.
-                - Recommendation should be one of: "Apply", "Apply after improvements", or "Do not apply".
+                - Keywords_To_Add should contain keywords from the job description that accurately represent the candidate's existing experience but are not 		  currently present in the resume.
+		- Summary should give a summary of the skills the candidate possesses, but also indicate the missing skills
+		  For Example:Candidate has strong experience in SQL, Python, stakeholder management and analytics. Missing Databricks and Azure. Resume is 		  suitable after adding cloud experience.
+		- Interview_Preparation should mention which of the skills or technical stack that the candidate needs to prepare for the interview.
+                - Recommendation should be Singular: "Apply", "Apply after improvements", or "Do not apply". 
+		   - If Overall_Match_Score is 80 or above, return "Apply".
+		   - If Overall_Match_Score is between 60 and 79, return "Apply after improvements".
+		   - If Overall_Match_Score is below 60, return "Do not apply".
 
                 
