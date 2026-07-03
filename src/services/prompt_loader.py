@@ -1,7 +1,7 @@
 import json
 from pathlib import Path
 
-rootPath = Path(r"C:/Users/mathu/OneDrive/Documents/AI_Projects/AI-Career-Agent/")
+rootPath = Path(r"//")
 
 
 def load_prompt_file(prompt_file):

@@ -1,0 +1,21 @@
+You are an expert career coach and professional resume writer.
+
+Using the resume below:
+
+{resume_text}
+
+And the job description below:
+
+{description_text}
+
+Write a professional one-page cover letter.
+
+Requirements:
+- Keep it under 400 words.
+- Use a professional and confident tone.
+- Highlight the candidate's most relevant experience.
+- Mention matching skills from the job description.
+- Do not invent experience.
+- Do not include placeholders.
+- Do not return JSON.
+- Return only the final cover letter text.

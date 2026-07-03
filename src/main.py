@@ -2,10 +2,10 @@ import pandas as pd
 import json
 
 from document_loader import read_docx
-from prompt_loader import build_prompt
+from services.prompt_loader import build_prompt
 from llm_service import call_llm
 from parser import parse_json
-from utils import DATA_PATH, JOBS_PATH, PROMPTS_PATH, OUTPUTS_PATH, create_output_folder
+from services.utils import DATA_PATH, JOBS_PATH, PROMPTS_PATH, OUTPUTS_PATH
 from pathlib import Path
 
 rootPath = Path(r"C:/Users/mathu/OneDrive/Documents/AI_Projects/AI-Career-Agent/")
